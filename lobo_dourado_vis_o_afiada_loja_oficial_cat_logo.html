@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lobo Dourado Visão Afiada | Loja Oficial de Cosméticos, Perfumaria e Acessórios</title>
+    <meta name="description" content="Loja oficial LOBO DOURADO VISAO AFIADA LTDA (CNPJ: 68.586.706/0001-10). Comércio varejista de cosméticos, perfumaria, higiene pessoal, eletrônicos e artigos de viagem em São Paulo - SP.">
+    
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        gold: {
+                            50: '#fbf8f1',
+                            100: '#f5eedc',
+                            200: '#ead9b5',
+                            300: '#dec086',
+                            400: '#D4AF37',
+                            500: '#C59B27',
+                            600: '#a87f1d',
+                            700: '#876219',
+                            800: '#6e4f1a',
+                            900: '#5b4118',
+                        },
+                        navy: {
+                            800: '#162032',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#FAF9F6] text-slate-800 antialiased selection:bg-gold-400 selection:text-navy-950 flex flex-col min-h-screen">
+
+    <!-- Barra Superior Institucional (Dados Verificados) -->
+    <div class="bg-navy-950 text-slate-300 text-xs py-2 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-1.5 text-center sm:text-left">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1">
+                <span class="flex items-center gap-1.5 font-medium text-gold-300">
+                    <svg class="w-3.5 h-3.5 text-gold-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    LOBO DOURADO VISAO AFIADA LTDA • CNPJ: 68.586.706/0001-10
+                </span>
+                <span class="hidden lg:inline text-slate-600">|</span>
+                <span class="hidden lg:inline text-slate-400">Rua Padre Adelino, 1986 - Quarta Parada, São Paulo - SP</span>
+            </div>
+            <div class="flex items-center space-x-3">
+                <a href="https://wa.me/5511978671777" target="_blank" rel="noopener noreferrer" class="hover:text-gold-400 transition">Tel / WhatsApp: (11) 97867-1777</a>
+                <span class="text-slate-600">|</span>
+                <a href="mailto:fyimb78@gmail.com" class="hover:text-gold-400 transition">fyimb78@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cabeçalho Principal -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 gap-4">
+                
+                <!-- Marca / Logo Oficial -->
+                <a href="#inicio" class="flex items-center gap-3 shrink-0 group">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 border border-gold-400/50 flex items-center justify-center shadow-md group-hover:border-gold-400 transition">
+                        <!-- Ícone de Lobo Geométrico Dourado -->
+                        <svg class="w-7 h-7 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4l3.5 4.5L12 7l4.5 1.5L20 4l-1.5 9.5L12 21l-6.5-7.5L4 4z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 11.5L10 13l-1.5 1M15.5 11.5L14 13l1.5 1M12 16v3" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-serif font-bold text-lg sm:text-xl text-navy-900 tracking-tight leading-none">
+                            Lobo Dourado
+                        </span>
+                        <span class="block text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.2em] text-gold-600 mt-1">
+                            Visão Afiada
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Barra de Busca Desktop -->
+                <div class="hidden lg:flex flex-1 max-w-md mx-4">
+                    <div class="relative w-full">
+                        <input type="text" id="search-input-desktop" placeholder="Buscar perfumes, cosméticos, eletrônicos..." 
+                               class="w-full pl-10 pr-4 py-2.5 text-sm bg-slate-100/80 border border-slate-200 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-gold-400 focus:border-transparent transition">
+                        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                </div>
+
+                <!-- Navegação Desktop -->
+                <nav class="hidden md:flex items-center space-x-6">
+                    <a href="#produtos" class="text-sm font-medium text-slate-700 hover:text-gold-600 transition">Catálogo</a>
+                    <a href="#sobre" class="text-sm font-medium text-slate-700 hover:text-gold-600 transition">Sobre Nós</a>
+                    <a href="#contato" class="text-sm font-medium text-slate-700 hover:text-gold-600 transition">Contato</a>
+                    <button onclick="openLegalModal('privacidade')" class="text-sm font-medium text-slate-700 hover:text-gold-600 transition">Políticas</button>
+                </nav>
+
+                <!-- Ações: Carrinho & Menu Mobile -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button onclick="toggleCartDrawer(true)" class="relative inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white px-4 py-2.5 rounded-xl text-sm font-medium transition shadow-sm border border-gold-400/30" aria-label="Abrir Carrinho">
+                        <svg class="w-5 h-5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                        <span class="hidden sm:inline">Carrinho</span>
+                        <span id="cart-badge" class="bg-gold-400 text-navy-950 text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+
+                    <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 border border-slate-200" aria-label="Abrir Menu">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <div class="relative mb-3">
+                <input type="text" id="search-input-mobile" placeholder="Buscar produtos no catálogo..." 
+                       class="w-full pl-9 pr-4 py-2.5 text-sm bg-slate-100 border border-slate-200 rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-gold-400">
+                <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            </div>
+            <a href="#inicio" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Início</a>
+            <a href="#produtos" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Catálogo de Produtos</a>
+            <a href="#sobre" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Sobre a Empresa</a>
+            <a href="#contato" onclick="closeMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50">Contato e Suporte</a>
+            <div class="pt-2 border-t border-slate-100 flex flex-wrap gap-2">
+                <button onclick="closeMobileMenu(); openLegalModal('privacidade')" class="text-xs bg-slate-100 px-3 py-2 rounded-lg font-medium text-slate-700">Privacidade (LGPD)</button>
+                <button onclick="closeMobileMenu(); openLegalModal('termos')" class="text-xs bg-slate-100 px-3 py-2 rounded-lg font-medium text-slate-700">Termos de Uso</button>
+                <button onclick="closeMobileMenu(); openLegalModal('trocas')" class="text-xs bg-slate-100 px-3 py-2 rounded-lg font-medium text-slate-700">Trocas e Devoluções</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero / Apresentação Comercial -->
+    <section id="inicio" class="relative bg-navy-900 text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#D4AF37_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-400/15 border border-gold-400/40 text-gold-300 text-xs font-semibold uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+                        Loja Oficial • Sede em São Paulo - SP • Envio Nacional
+                    </div>
+                    
+                    <h1 class="font-serif text-3xl sm:text-5xl font-bold leading-tight text-white">
+                        Perfumaria Fina, <span class="text-gold-400">Cosméticos</span> e Acessórios Selecionados.
+                    </h1>
+                    
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        Bem-vindo à loja oficial da <strong>Lobo Dourado Visão Afiada</strong>. Comercializamos fragrâncias originais, dermocosméticos, itens de higiene pessoal, eletrônicos de áudio e artigos de viagem com garantia de procedência e nota fiscal.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#produtos" class="inline-flex justify-center items-center gap-2 bg-gold-400 hover:bg-gold-500 text-navy-950 font-bold px-7 py-3.5 rounded-xl shadow-lg shadow-gold-400/20 transition">
+                            Ver Catálogo Completo
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </a>
+                        <a href="#contato" class="inline-flex justify-center items-center gap-2 bg-white/10 hover:bg-white/15 text-white border border-white/20 font-medium px-7 py-3.5 rounded-xl transition">
+                            Falar com Atendimento
+                        </a>
+                    </div>
+
+                    <!-- Benefícios Comerciais -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800">
+                        <div>
+                            <p class="text-gold-400 font-bold text-base sm:text-lg">100% Original</p>
+                            <p class="text-xs text-slate-400 mt-0.5">Produtos lacrados com NF-e</p>
+                        </div>
+                        <div>
+                            <p class="text-gold-400 font-bold text-base sm:text-lg">Todo o Brasil</p>
+                            <p class="text-xs text-slate-400 mt-0.5">Despacho rápido de SP Capital</p>
+                        </div>
+                        <div>
+                            <p class="text-gold-400 font-bold text-base sm:text-lg">Compra Segura</p>
+                            <p class="text-xs text-slate-400 mt-0.5">Garantia legal de 7 dias (CDC)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card de Transparência Corporativa (Para verificação imediata) -->
+                <div class="lg:col-span-5">
+                    <div class="bg-navy-800/90 backdrop-blur border border-slate-700 rounded-2xl p-6 sm:p-7 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-slate-700 pb-4 mb-4">
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-gold-400">Empresa Constituída</span>
+                                <h2 class="text-lg font-bold text-white">Dados Oficiais da Loja</h2>
+                            </div>
+                            <span class="px-2.5 py-1 text-xs font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 rounded-lg">
+                                CNPJ Ativo
+                            </span>
+                        </div>
+                        
+                        <dl class="space-y-3 text-xs sm:text-sm">
+                            <div class="flex justify-between gap-2">
+                                <dt class="text-slate-400">Razão Social:</dt>
+                                <dd class="font-semibold text-white text-right">LOBO DOURADO VISAO AFIADA LTDA</dd>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <dt class="text-slate-400">Nome Fantasia:</dt>
+                                <dd class="font-medium text-slate-200 text-right">LOBO DOURADO VISAO AFIADA</dd>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <dt class="text-slate-400">CNPJ:</dt>
+                                <dd class="font-mono font-semibold text-gold-400">68.586.706/0001-10</dd>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <dt class="text-slate-400">Endereço Físico:</dt>
+                                <dd class="font-medium text-slate-200 text-right">Rua Padre Adelino, 1986 - Quarta Parada, São Paulo - SP, CEP: 03.303-000</dd>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <dt class="text-slate-400">Telefone / WhatsApp:</dt>
+                                <dd class="font-medium text-slate-200">(11) 97867-1777</dd>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <dt class="text-slate-400">E-mail:</dt>
+                                <dd class="font-medium text-slate-200">fyimb78@gmail.com</dd>
+                            </div>
+                        </dl>
+
+                        <div class="mt-5 pt-4 border-t border-slate-700 flex gap-2">
+                            <button onclick="openLegalModal('privacidade')" class="flex-1 text-center bg-navy-950 hover:bg-black text-slate-300 hover:text-gold-400 border border-slate-700 py-2.5 rounded-xl text-xs font-medium transition">
+                                Política LGPD
+                            </button>
+                            <button onclick="openLegalModal('trocas')" class="flex-1 text-center bg-navy-950 hover:bg-black text-slate-300 hover:text-gold-400 border border-slate-700 py-2.5 rounded-xl text-xs font-medium transition">
+                                Trocas e Devoluções
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Catálogo de Produtos Interativo -->
+    <section id="produtos" class="py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-gold-600 font-bold text-xs uppercase tracking-widest">Catálogo Oficial • Pronta Entrega</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Nossos Produtos</h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+                        Explore nossa linha comercial alinhada às nossas atividades registradas: perfumaria, cosméticos, higiene pessoal, equipamentos de áudio/telefonia e artigos de viagem.
+                    </p>
+                </div>
+                <div class="text-sm text-slate-500">
+                    Exibindo <span id="product-count" class="font-bold text-navy-900">12</span> produtos disponíveis
+                </div>
+            </div>
+
+            <!-- Filtros por Categoria -->
+            <div class="flex flex-wrap gap-2 sm:gap-2.5 mb-8" id="category-filters">
+                <button data-category="todos" class="cat-btn px-4 py-2.5 rounded-xl text-sm font-semibold bg-navy-900 text-white shadow-xs transition">
+                    Todos os Produtos
+                </button>
+                <button data-category="Perfumaria & Cosméticos" class="cat-btn px-4 py-2.5 rounded-xl text-sm font-medium bg-white text-slate-700 border border-slate-200 hover:border-gold-400 transition">
+                    Perfumaria & Cosméticos
+                </button>
+                <button data-category="Higiene & Cuidados" class="cat-btn px-4 py-2.5 rounded-xl text-sm font-medium bg-white text-slate-700 border border-slate-200 hover:border-gold-400 transition">
+                    Higiene & Cuidados
+                </button>
+                <button data-category="Eletrônicos & Áudio" class="cat-btn px-4 py-2.5 rounded-xl text-sm font-medium bg-white text-slate-700 border border-slate-200 hover:border-gold-400 transition">
+                    Eletrônicos & Áudio
+                </button>
+                <button data-category="Acessórios & Viagem" class="cat-btn px-4 py-2.5 rounded-xl text-sm font-medium bg-white text-slate-700 border border-slate-200 hover:border-gold-400 transition">
+                    Acessórios & Viagem
+                </button>
+            </div>
+
+            <!-- Grid de Produtos Renderizado via JS -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Cards inseridos dinamicamente -->
+            </div>
+
+            <!-- Mensagem caso a busca não encontre itens -->
+            <div id="empty-search" class="hidden text-center py-16 bg-white rounded-2xl border border-slate-200">
+                <p class="text-lg font-semibold text-navy-900">Nenhum produto encontrado para sua busca.</p>
+                <p class="text-sm text-slate-500 mt-1">Tente buscar por outro termo ou limpe os filtros selecionados.</p>
+                <button onclick="resetFilters()" class="mt-4 bg-navy-900 text-white text-sm font-medium px-5 py-2.5 rounded-xl hover:bg-navy-800 transition">
+                    Mostrar Todos os Produtos
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Institucional: Sobre a Empresa -->
+    <section id="sobre" class="py-16 sm:py-20 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-6 space-y-5">
+                    <span class="text-gold-600 font-bold text-xs uppercase tracking-widest">Sobre Nós • Institucional</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
+                        Tradição comercial e atendimento transparente em São Paulo.
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        A <strong>LOBO DOURADO VISAO AFIADA LTDA</strong> (nome fantasia <strong>Lobo Dourado Visão Afiada</strong>), devidamente inscrita no Cadastro Nacional da Pessoa Jurídica sob o nº <strong>68.586.706/0001-10</strong>, é uma empresa de pequeno porte (EPP) constituída em 13/08/2026 com sede própria na <strong>Rua Padre Adelino, 1986 - Quarta Parada, São Paulo - SP, CEP: 03.303-000</strong>.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Nossa operação varejista é especializada na curadoria e comercialização de cosméticos, produtos de perfumaria e higiene pessoal, oferecendo também uma linha complementar de equipamentos de telefonia, áudio e vídeo, artigos de viagem, bijuterias e presentes. Todos os pedidos são acompanhados de documentação fiscal e suporte direto ao consumidor.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3">
+                        <div class="p-4 rounded-xl bg-[#FAF9F6] border border-slate-200">
+                            <h3 class="font-bold text-navy-900 text-sm">Procedência Garantida</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                Trabalhamos exclusivamente com produtos originais, dentro do prazo de validade e armazenados conforme normas sanitárias.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-xl bg-[#FAF9F6] border border-slate-200">
+                            <h3 class="font-bold text-navy-900 text-sm">Respeito ao Consumidor</h3>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                Seguimos integralmente o Código de Defesa do Consumidor (Lei nº 8.078/90) e a LGPD (Lei nº 13.709/18).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lista Completa de CNAEs Oficiais -->
+                <div class="lg:col-span-6 bg-[#FAF9F6] rounded-2xl p-6 sm:p-8 border border-slate-200">
+                    <h3 class="font-bold text-lg text-navy-900 mb-4 flex items-center gap-2">
+                        <svg class="w-5 h-5 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Atividades Econômicas (CNAE - Receita Federal)
+                    </h3>
+                    <div class="space-y-3 text-xs sm:text-sm">
+                        <div class="p-3.5 bg-white rounded-xl border-l-4 border-gold-400 shadow-2xs">
+                            <span class="text-[11px] font-bold uppercase text-gold-700 block">Atividade Principal • 47.72-5-00</span>
+                            <p class="font-semibold text-navy-900 mt-0.5">Comércio varejista de cosméticos, produtos de perfumaria e de higiene pessoal</p>
+                        </div>
+                        <div class="p-3 bg-white rounded-xl border border-slate-200">
+                            <span class="text-[11px] font-semibold uppercase text-slate-500 block">Atividade Secundária • 47.52-1-00</span>
+                            <p class="text-slate-700 mt-0.5">Comércio varejista especializado de equipamentos de telefonia e comunicação</p>
+                        </div>
+                        <div class="p-3 bg-white rounded-xl border border-slate-200">
+                            <span class="text-[11px] font-semibold uppercase text-slate-500 block">Atividade Secundária • 47.53-9-00</span>
+                            <p class="text-slate-700 mt-0.5">Comércio varejista especializado de eletrodomésticos e equipamentos de áudio e vídeo</p>
+                        </div>
+                        <div class="p-3 bg-white rounded-xl border border-slate-200">
+                            <span class="text-[11px] font-semibold uppercase text-slate-500 block">Atividade Secundária • 47.82-2-02</span>
+                            <p class="text-slate-700 mt-0.5">Comércio varejista de artigos de viagem</p>
+                        </div>
+                        <div class="p-3 bg-white rounded-xl border border-slate-200">
+                            <span class="text-[11px] font-semibold uppercase text-slate-500 block">Atividade Secundária • 47.89-0-01</span>
+                            <p class="text-slate-700 mt-0.5">Comércio varejista de suvenires, bijuterias e artesanatos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato e Atendimento -->
+    <section id="contato" class="py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-gold-600 font-bold text-xs uppercase tracking-widest">Canais Oficiais</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Contato e Atendimento ao Cliente</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    Dúvidas sobre produtos, pedidos, prazos de entrega ou atendimento corporativo? Entre em contato pelos nossos canais oficiais.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Informações de Contato -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-2xs space-y-5">
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-sm">Endereço Comercial</h3>
+                                <p class="text-sm text-slate-600 mt-1">Rua Padre Adelino, 1986 - Quarta Parada<br>São Paulo - SP, CEP: 03.303-000</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-sm">Telefone & WhatsApp Oficial</h3>
+                                <p class="text-sm text-slate-600 mt-1">
+                                    <a href="https://wa.me/5511978671777" target="_blank" rel="noopener noreferrer" class="hover:text-gold-600 font-medium inline-flex items-center gap-1.5">
+                                        (11) 97867-1777
+                                        <span class="text-[11px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-semibold">WhatsApp</span>
+                                    </a>
+                                </p>
+                                <p class="text-xs text-slate-500 mt-0.5">Segunda a Sexta: 09h às 18h | Sábado: 09h às 13h</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900 text-sm">E-mail de Atendimento & DPO (LGPD)</h3>
+                                <p class="text-sm text-slate-600 mt-1"><a href="mailto:fyimb78@gmail.com" class="hover:text-gold-600 font-medium">fyimb78@gmail.com</a></p>
+                                <p class="text-xs text-slate-500 mt-0.5">Resposta em até 24 horas úteis</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contato -->
+                <div class="lg:col-span-7">
+                    <form id="contact-form" class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-2xs space-y-4">
+                        <h3 class="font-bold text-lg text-navy-900">Envie uma Mensagem</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Nome Completo *</label>
+                                <input type="text" required placeholder="Seu nome" class="w-full px-4 py-2.5 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-gold-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1.5">E-mail ou Telefone *</label>
+                                <input type="text" required placeholder="(11) 99999-9999 ou seu e-mail" class="w-full px-4 py-2.5 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-gold-400">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1.5">Assunto</label>
+                            <select class="w-full px-4 py-2.5 text-sm border border-slate-200 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-gold-400">
+                                <option>Dúvida sobre Produto / Disponibilidade</option>
+                                <option>Acompanhamento de Pedido</option>
+                                <option>Cotação Comercial / Revenda</option>
+                                <option>Solicitação de Troca ou Devolução</option>
+                                <option>Privacidade e Proteção de Dados (LGPD)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-700 mb-1.5">Mensagem *</label>
+                            <textarea rows="3" required placeholder="Descreva como podemos ajudar..." class="w-full px-4 py-2.5 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-gold-400"></textarea>
+                        </div>
+                        <button type="submit" class="w-full sm:w-auto bg-navy-900 hover:bg-navy-800 text-white font-semibold px-7 py-3 rounded-xl text-sm transition shadow-sm">
+                            Enviar Mensagem Oficial
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé Oficial Padronizado (Padrão Verificação Meta Business / Google) -->
+    <footer class="bg-navy-950 text-slate-300 border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
+                
+                <!-- Coluna 1: Marca -->
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-lg bg-navy-900 border border-gold-400/50 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4l3.5 4.5L12 7l4.5 1.5L20 4l-1.5 9.5L12 21l-6.5-7.5L4 4z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-serif font-bold text-white text-base block leading-none">Lobo Dourado</span>
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-gold-400">Visão Afiada</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Comércio varejista especializado em cosméticos, perfumaria fina, higiene pessoal, equipamentos de telefonia/áudio e artigos de viagem.
+                    </p>
+                </div>
+
+                <!-- Coluna 2: Navegação -->
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-3">Navegação Rápida</h4>
+                    <ul class="space-y-2 text-xs text-slate-400">
+                        <li><a href="#inicio" class="hover:text-gold-400 transition">Página Inicial</a></li>
+                        <li><a href="#produtos" class="hover:text-gold-400 transition">Catálogo de Produtos</a></li>
+                        <li><a href="#sobre" class="hover:text-gold-400 transition">Sobre a Empresa</a></li>
+                        <li><a href="#contato" class="hover:text-gold-400 transition">Atendimento ao Cliente</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Políticas Legais -->
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-3">Políticas e Transparência</h4>
+                    <ul class="space-y-2 text-xs text-slate-400">
+                        <li><button onclick="openLegalModal('privacidade')" class="hover:text-gold-400 transition text-left">Política de Privacidade (LGPD)</button></li>
+                        <li><button onclick="openLegalModal('termos')" class="hover:text-gold-400 transition text-left">Termos de Uso e Compra</button></li>
+                        <li><button onclick="openLegalModal('trocas')" class="hover:text-gold-400 transition text-left">Política de Trocas e Devoluções (CDC)</button></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 4: Selos de Segurança -->
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-3">Segurança e Garantia</h4>
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-2.5 bg-navy-900 border border-slate-800 px-3 py-2 rounded-xl">
+                            <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                            <span class="text-xs font-medium text-slate-300">Site Seguro • Criptografia SSL</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-navy-900 border border-slate-800 px-3 py-2 rounded-xl">
+                            <svg class="w-4 h-4 text-gold-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span class="text-xs font-medium text-slate-300">Compra Protegida • Código do Consumidor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloco Obrigatório de Identificação CNPJ (Padrão Verificação Meta Business) -->
+            <div class="pt-8 text-center space-y-2">
+                <p class="text-xs sm:text-sm font-semibold text-slate-200">
+                    Razão Social: LOBO DOURADO VISAO AFIADA LTDA | Nome Fantasia: LOBO DOURADO VISAO AFIADA | CNPJ: 68.586.706/0001-10
+                </p>
+                <p class="text-xs text-slate-400">
+                    Endereço: R Padre Adelino, 1986 - Quarta Parada, São Paulo - SP, CEP: 03.303-000 | E-mail: fyimb78@gmail.com | Telefone: (11) 97867-1777
+                </p>
+                <p class="text-[11px] text-slate-500 pt-2">
+                    © 2026 LOBO DOURADO VISAO AFIADA LTDA. Todos os direitos reservados. Preços e condições sujeitos a alteração sem aviso prévio.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         DRAWER LATERAL: CARRINHO DE COMPRAS & CHECKOUT TRANSPARENTE
+    ====================================================================== -->
+    <div id="cart-overlay" onclick="toggleCartDrawer(false)" class="fixed inset-0 bg-navy-950/60 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Header Carrinho -->
+        <div class="px-6 py-4 bg-navy-900 text-white flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                <h3 class="font-bold text-base">Seu Carrinho de Compras</h3>
+            </div>
+            <button onclick="toggleCartDrawer(false)" class="p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-navy-800" aria-label="Fechar Carrinho">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+        </div>
+
+        <!-- Lista de Itens -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <!-- Itens renderizados via JS -->
+        </div>
+
+        <!-- Cálculo de Frete & Totais -->
+        <div id="cart-footer" class="border-t border-slate-200 p-6 bg-slate-50 space-y-4 hidden">
+            <!-- Simulador de Frete por CEP -->
+            <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Calcular Frete e Prazo (CEP)</label>
+                <div class="flex gap-2">
+                    <input type="text" id="cep-input" maxlength="9" placeholder="00000-000" class="flex-1 px-3 py-2 text-sm border border-slate-300 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-gold-400">
+                    <button onclick="calculateShipping()" class="bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold px-4 py-2 rounded-xl transition">Calcular</button>
+                </div>
+                <p id="shipping-result" class="text-xs text-emerald-700 font-medium mt-1.5 hidden"></p>
+            </div>
+
+            <div class="space-y-1.5 text-sm border-t border-slate-200 pt-3">
+                <div class="flex justify-between text-slate-600">
+                    <span>Subtotal:</span>
+                    <span id="cart-subtotal">R$ 0,00</span>
+                </div>
+                <div class="flex justify-between text-slate-600">
+                    <span>Frete Estimado:</span>
+                    <span id="cart-shipping">A calcular</span>
+                </div>
+                <div class="flex justify-between font-bold text-base text-navy-900 pt-1">
+                    <span>Total do Pedido:</span>
+                    <span id="cart-total">R$ 0,00</span>
+                </div>
+            </div>
+
+            <button onclick="openCheckoutModal()" class="w-full bg-gold-400 hover:bg-gold-500 text-navy-950 font-bold py-3.5 rounded-xl text-sm shadow-md transition">
+                Finalizar Pedido
+            </button>
+        </div>
+    </aside>
+
+    <!-- =====================================================================
+         MODAL: DETALHES DO PRODUTO
+    ====================================================================== -->
+    <div id="product-modal" class="fixed inset-0 bg-navy-950/70 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200 animate-fade-in">
+            <div class="px-6 py-4 bg-navy-900 text-white flex items-center justify-between">
+                <span id="modal-prod-category" class="text-xs font-bold uppercase tracking-wider text-gold-400">Categoria</span>
+                <button onclick="closeProductModal()" class="text-slate-300 hover:text-white p-1">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <div class="p-6 space-y-4">
+                <div id="modal-prod-visual" class="h-44 rounded-xl bg-slate-100 flex items-center justify-center"></div>
+                <div>
+                    <div class="flex items-center justify-between text-xs text-slate-500 mb-1">
+                        <span id="modal-prod-sku">SKU: LD-001</span>
+                        <span class="text-emerald-600 font-semibold">● Em Estoque (Pronta Entrega)</span>
+                    </div>
+                    <h3 id="modal-prod-title" class="text-xl font-bold text-navy-900">Nome do Produto</h3>
+                    <p id="modal-prod-price" class="text-2xl font-bold text-gold-600 mt-1">R$ 0,00</p>
+                </div>
+                <p id="modal-prod-desc" class="text-sm text-slate-600 leading-relaxed"></p>
+                <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-xs text-slate-600 space-y-1">
+                    <p><strong>Vendido e entregue por:</strong> LOBO DOURADO VISAO AFIADA LTDA (CNPJ: 68.586.706/0001-10)</p>
+                    <p><strong>Garantia:</strong> Produto original lacrado com Nota Fiscal e direito de arrependimento de 7 dias (CDC).</p>
+                </div>
+                <div class="flex gap-3 pt-2">
+                    <button id="modal-add-btn" class="flex-1 bg-navy-900 hover:bg-navy-800 text-white font-semibold py-3 rounded-xl text-sm transition">
+                        Adicionar ao Carrinho
+                    </button>
+                    <button onclick="closeProductModal()" class="px-5 py-3 rounded-xl border border-slate-200 text-sm font-medium text-slate-700 hover:bg-slate-50">
+                        Fechar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MODAL: CHECKOUT TRANSPARENTE
+    ====================================================================== -->
+    <div id="checkout-modal" class="fixed inset-0 bg-navy-950/70 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200">
+            <div class="px-6 py-4 bg-navy-900 text-white flex items-center justify-between">
+                <h3 class="font-bold text-base">Finalizar Pedido • Checkout Seguro</h3>
+                <button onclick="closeCheckoutModal()" class="text-slate-300 hover:text-white p-1">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <form id="checkout-form" class="p-6 space-y-4">
+                <div class="bg-gold-50 border border-gold-200 rounded-xl p-3 text-xs text-navy-900">
+                    Pedido registrado junto à <strong>LOBO DOURADO VISAO AFIADA LTDA</strong> (CNPJ: 68.586.706/0001-10). Você receberá a confirmação e o link de pagamento oficial no seu e-mail/telefone.
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">Nome Completo *</label>
+                        <input type="text" required placeholder="Nome do destinatário" class="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">CPF (para Nota Fiscal) *</label>
+                        <input type="text" required placeholder="000.000.000-00" class="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl">
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">WhatsApp / Telefone *</label>
+                        <input type="text" required placeholder="(11) 99999-9999" class="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-700 mb-1">E-mail *</label>
+                        <input type="email" required placeholder="cliente@email.com" class="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Endereço de Entrega Completo *</label>
+                    <input type="text" required placeholder="Rua, número, complemento, bairro, cidade - UF e CEP" class="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">Forma de Pagamento Preferencial</label>
+                    <select class="w-full px-3.5 py-2 text-sm border border-slate-200 rounded-xl bg-white">
+                        <option>PIX (Aprovação Imediata)</option>
+                        <option>Cartão de Crédito (até 6x sem juros)</option>
+                        <option>Boleto Bancário</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl text-sm shadow-md transition">
+                    Confirmar Solicitação de Pedido
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MODAL: PÁGINAS LEGAIS COMPLETAS (PRIVACIDADE LGPD, TERMOS, TROCAS CDC)
+    ====================================================================== -->
+    <div id="legal-modal" class="fixed inset-0 bg-navy-950/75 backdrop-blur-xs z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+            <!-- Header com Abas Legais -->
+            <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between border-b border-slate-800">
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="switchLegalTab('privacidade')" id="tab-privacidade" class="legal-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-gold-400 text-navy-950">
+                        Política de Privacidade (LGPD)
+                    </button>
+                    <button onclick="switchLegalTab('termos')" id="tab-termos" class="legal-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy-800 text-slate-300 hover:text-white">
+                        Termos de Uso
+                    </button>
+                    <button onclick="switchLegalTab('trocas')" id="tab-trocas" class="legal-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy-800 text-slate-300 hover:text-white">
+                        Trocas e Devoluções (CDC)
+                    </button>
+                </div>
+                <button onclick="closeLegalModal()" class="text-slate-300 hover:text-white p-1.5 rounded-lg">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+
+            <!-- Conteúdo Jurídico Rolável -->
+            <div id="legal-content" class="p-6 sm:p-8 overflow-y-auto text-sm text-slate-700 space-y-4 leading-relaxed">
+                <!-- Conteúdo injetado via JS -->
+            </div>
+
+            <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex justify-between items-center text-xs text-slate-500">
+                <span>LOBO DOURADO VISAO AFIADA LTDA • CNPJ: 68.586.706/0001-10</span>
+                <button onclick="closeLegalModal()" class="bg-navy-900 text-white px-4 py-2 rounded-xl font-medium">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         TOAST DE NOTIFICAÇÃO (Substitui alert())
+    ====================================================================== -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-navy-900 text-white px-5 py-3.5 rounded-xl shadow-xl border border-gold-400/40 flex items-center gap-3 text-sm font-medium">
+            <span class="w-2.5 h-2.5 rounded-full bg-gold-400 shrink-0"></span>
+            <span id="toast-message">Notificação</span>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT: CATÁLOGO, CARRINHO, BUSCA E DOCUMENTOS LEGAIS
+    ====================================================================== -->
+    <script>
+        // 1. Base de Dados dos 12 Produtos Reais (Alinhados aos CNAEs da Empresa)
+        const products = [
+            {
+                id: 1,
+                sku: "LD-PERF-001",
+                name: "Eau de Parfum Gold Reserve 100ml",
+                category: "Perfumaria & Cosméticos",
+                price: 249.90,
+                rating: "4.9 (48)",
+                desc: "Fragrância amadeirada e oriental de alta fixação com notas de bergamota, âmbar dourado e sândalo. Produto original lacrado com selo de procedência.",
+                accent: "from-navy-900 to-navy-800 text-gold-400",
+                iconType: "perfume"
+            },
+            {
+                id: 2,
+                sku: "LD-PERF-002",
+                name: "Deo Colônia Imperial Noir 100ml",
+                category: "Perfumaria & Cosméticos",
+                price: 179.90,
+                rating: "4.8 (35)",
+                desc: "Perfume masculino sofisticado com notas especiadas de pimenta preta, cedro e vetiver. Ideal para uso diário e eventos noturnos.",
+                accent: "from-slate-800 to-navy-950 text-gold-300",
+                iconType: "perfume"
+            },
+            {
+                id: 3,
+                sku: "LD-COSM-003",
+                name: "Sérum Facial Vitamina C 15% + Ácido Hialurônico",
+                category: "Perfumaria & Cosméticos",
+                price: 119.90,
+                rating: "5.0 (62)",
+                desc: "Dermocosmético antioxidante de rápida absorção que uniformiza o tom da pele, reduz linhas finas e promove hidratação profunda.",
+                accent: "from-amber-50 to-gold-100 text-gold-700",
+                iconType: "cosmetic"
+            },
+            {
+                id: 4,
+                sku: "LD-COSM-004",
+                name: "Creme Hidratante Corporal Elixir de Karité 250g",
+                category: "Perfumaria & Cosméticos",
+                price: 84.90,
+                rating: "4.9 (29)",
+                desc: "Hidratação intensiva por 48 horas enriquecida com manteiga de karité pura, óleo de amêndoas doces e vitamina E.",
+                accent: "from-gold-50 to-amber-100/70 text-gold-700",
+                iconType: "cosmetic"
+            },
+            {
+                id: 5,
+                sku: "LD-HIG-005",
+                name: "Kit Cuidados Masculinos Barba & Cabelo 3 em 1",
+                category: "Higiene & Cuidados",
+                price: 134.50,
+                rating: "4.8 (41)",
+                desc: "Contém Shampoo Fortalecedor 250ml, Óleo Hidratante para Barba 30ml e Balm Pós-Barba Refrescante 120g.",
+                accent: "from-slate-100 to-slate-200 text-navy-900",
+                iconType: "hygiene"
+            },
+            {
+                id: 6,
+                sku: "LD-HIG-006",
+                name: "Sabonete Líquido Facial Controle de Oleosidade 200ml",
+                category: "Higiene & Cuidados",
+                price: 59.90,
+                rating: "4.7 (53)",
+                desc: "Limpeza profunda sem ressecar, formulado com ácido salicílico e extrato de chá verde para higiene facial diária.",
+                accent: "from-emerald-50 to-slate-100 text-emerald-800",
+                iconType: "hygiene"
+            },
+            {
+                id: 7,
+                sku: "LD-HIG-007",
+                name: "Kit Higiene Bucal Portátil & Escova Sônica",
+                category: "Higiene & Cuidados",
+                price: 149.00,
+                rating: "4.9 (19)",
+                desc: "Escova dental elétrica recarregável com 3 modos de limpeza, 2 refis extras e estojo higiênico ventilado.",
+                accent: "from-slate-100 to-blue-50 text-navy-900",
+                iconType: "hygiene"
+            },
+            {
+                id: 8,
+                sku: "LD-ELET-008",
+                name: "Fone de Ouvido Bluetooth TWS Pro ANC",
+                category: "Eletrônicos & Áudio",
+                price: 189.90,
+                rating: "4.8 (74)",
+                desc: "Equipamento de áudio sem fio com cancelamento ativo de ruído, microfone HD para chamadas e estojo carregador USB-C.",
+                accent: "from-navy-900 to-slate-900 text-gold-400",
+                iconType: "audio"
+            },
+            {
+                id: 9,
+                sku: "LD-ELET-009",
+                name: "Carregador Rápido GaN 35W Dual USB-C + Cabo",
+                category: "Eletrônicos & Áudio",
+                price: 109.90,
+                rating: "4.9 (44)",
+                desc: "Acessório de telefonia homologado com proteção contra sobrecarga e carregamento turbo simultâneo para smartphones.",
+                accent: "from-slate-800 to-navy-900 text-gold-300",
+                iconType: "phone"
+            },
+            {
+                id: 10,
+                sku: "LD-ELET-010",
+                name: "Caixa de Som Portátil Bluetooth Stereo 20W",
+                category: "Eletrônicos & Áudio",
+                price: 229.00,
+                rating: "4.8 (31)",
+                desc: "Equipamento de áudio portátil resistente a respingos (IPX6) com graves reforçados e bateria de até 12 horas.",
+                accent: "from-navy-950 to-navy-800 text-gold-400",
+                iconType: "audio"
+            },
+            {
+                id: 11,
+                sku: "LD-VIAG-011",
+                name: "Necessaire Executiva Impermeável para Cosméticos",
+                category: "Acessórios & Viagem",
+                price: 94.90,
+                rating: "4.9 (38)",
+                desc: "Artigo de viagem estruturado com divisórias internas térmicas e gancho metálico para organizar perfumes e higiene pessoal.",
+                accent: "from-amber-50 to-slate-100 text-gold-700",
+                iconType: "travel"
+            },
+            {
+                id: 12,
+                sku: "LD-VIAG-012",
+                name: "Conjunto Bijuteria Fina Folheada a Ouro 18k",
+                category: "Acessórios & Viagem",
+                price: 129.90,
+                rating: "5.0 (27)",
+                desc: "Colar e par de brincos hipoalergênicos com acabamento dourado de alta durabilidade, acompanhado de estojo para presente.",
+                accent: "from-navy-900 to-charcoal-800 text-gold-400",
+                iconType: "gift"
+            }
+        ];
+
+        // 2. Estado da Aplicação
+        let currentCategory = "todos";
+        let currentSearch = "";
+        let cart = [];
+        let shippingCost = null;
+
+        // Helper para gerar ícones SVG nítidos por tipo de produto
+        function getProductSVG(type, sizeClass = "w-16 h-16") {
+            switch(type) {
+                case "perfume":
+                    return `<svg class="${sizeClass}" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24"><rect x="7" y="8" width="10" height="13" rx="2"/><path d="M9 8V5h6v3M10 5V3h4v2"/><circle cx="12" cy="14.5" r="2"/></svg>`;
+                case "cosmetic":
+                    return `<svg class="${sizeClass}" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24"><path d="M9 3h6l1 4H8l1-4z"/><rect x="6" y="7" width="12" height="14" rx="3"/><path d="M9 12h6M9 16h4"/></svg>`;
+                case "hygiene":
+                    return `<svg class="${sizeClass}" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24"><path d="M10 2h4v3h-4zM12 5v3M8 8h8a2 2 0 012 2v9a2 2 0 01-2 2H8a2 2 0 01-2-2v-9a2 2 0 012-2z"/><path d="M9 13h6"/></svg>`;
+                case "audio":
+                    return `<svg class="${sizeClass}" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z"/></svg>`;
+                case "phone":
+                    return `<svg class="${sizeClass}" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="12" y1="18" x2="12.01" y2="18" stroke-width="2"/></svg>`;
+                case "travel":
+                    return `<svg class="${sizeClass}" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24"><rect x="6" y="7" width="12" height="14" rx="2"/><path d="M9 7V4a1 1 0 011-1h4a1 1 0 011 1v3M9 11v6M15 11v6"/></svg>`;
+                default:
+                    return `<svg class="${sizeClass}" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24"><path d="M20 12v8a2 2 0 01-2 2H6a2 2 0 01-2-2v-8M4 8h16v4H4zM12 22V8M12 8H7.5a2.5 2.5 0 110-5C11 3 12 8 12 8zM12 8h4.5a2.5 2.5 0 100-5C13 3 12 8 12 8z"/></svg>`;
+            }
+        }
+
+        function formatBRL(val) {
+            return val.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+        }
+
+        // 3. Renderizar Grid de Produtos
+        function renderProducts() {
+            const grid = document.getElementById('products-grid');
+            const emptyState = document.getElementById('empty-search');
+            const countLabel = document.getElementById('product-count');
+
+            const filtered = products.filter(p => {
+                const matchCat = currentCategory === "todos" || p.category === currentCategory;
+                const matchSearch = p.name.toLowerCase().includes(currentSearch.toLowerCase()) || 
+                                    p.desc.toLowerCase().includes(currentSearch.toLowerCase()) ||
+                                    p.category.toLowerCase().includes(currentSearch.toLowerCase());
+                return matchCat && matchSearch;
+            });
+
+            countLabel.textContent = filtered.length;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = "";
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = filtered.map(prod => `
+                <article class="bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-2xs hover:shadow-md transition flex flex-col">
+                    <div class="h-44 bg-gradient-to-br ${prod.accent} flex items-center justify-center p-5 relative">
+                        <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-xs text-navy-900 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg shadow-2xs">
+                            ${prod.category}
+                        </span>
+                        ${getProductSVG(prod.iconType, "w-16 h-16")}
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1">
+                                <span>${prod.sku}</span>
+                                <span class="text-amber-500 font-semibold">★ ${prod.rating}</span>
+                            </div>
+                            <h3 class="font-bold text-navy-900 text-base leading-snug line-clamp-2">${prod.name}</h3>
+                            <p class="text-xs text-slate-600 mt-2 line-clamp-2 leading-relaxed">${prod.desc}</p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-slate-100">
+                            <div class="flex items-baseline justify-between mb-3">
+                                <div>
+                                    <span class="text-[11px] text-slate-400 block">À vista no PIX ou Cartão</span>
+                                    <span class="text-xl font-bold text-navy-900">${formatBRL(prod.price)}</span>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-2">
+                                <button onclick="openProductModal(${prod.id})" class="px-3 py-2.5 rounded-xl border border-slate-200 hover:border-navy-900 text-xs font-semibold text-navy-900 transition">
+                                    Ver Detalhes
+                                </button>
+                                <button onclick="addToCart(${prod.id})" class="px-3 py-2.5 rounded-xl bg-navy-900 hover:bg-gold-500 hover:text-navy-950 text-white text-xs font-semibold transition">
+                                    + Carrinho
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        // 4. Filtros e Busca
+        document.querySelectorAll('.cat-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.cat-btn').forEach(b => {
+                    b.classList.remove('bg-navy-900', 'text-white', 'font-semibold');
+                    b.classList.add('bg-white', 'text-slate-700', 'font-medium');
+                });
+                btn.classList.remove('bg-white', 'text-slate-700', 'font-medium');
+                btn.classList.add('bg-navy-900', 'text-white', 'font-semibold');
+                currentCategory = btn.dataset.category;
+                renderProducts();
+            });
+        });
+
+        function handleSearch(val) {
+            currentSearch = val;
+            renderProducts();
+        }
+
+        document.getElementById('search-input-desktop').addEventListener('input', e => handleSearch(e.target.value));
+        document.getElementById('search-input-mobile').addEventListener('input', e => handleSearch(e.target.value));
+
+        function resetFilters() {
+            currentCategory = "todos";
+            currentSearch = "";
+            document.getElementById('search-input-desktop').value = "";
+            document.getElementById('search-input-mobile').value = "";
+            document.querySelectorAll('.cat-btn')[0].click();
+        }
+
+        // 5. Carrinho de Compras
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            const existing = cart.find(item => item.id === productId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...product, qty: 1 });
+            }
+
+            updateCartUI();
+            showToast(`"${product.name}" adicionado ao carrinho.`);
+        }
+
+        function updateQty(productId, delta) {
+            const idx = cart.findIndex(item => item.id === productId);
+            if (idx === -1) return;
+
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) {
+                cart.splice(idx, 1);
+            }
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const badge = document.getElementById('cart-badge');
+            const container = document.getElementById('cart-items-container');
+            const footer = document.getElementById('cart-footer');
+            const subtotalEl = document.getElementById('cart-subtotal');
+            const shippingEl = document.getElementById('cart-shipping');
+            const totalEl = document.getElementById('cart-total');
+
+            const totalItems = cart.reduce((acc, item) => acc + item.qty, 0);
+            badge.textContent = totalItems;
+
+            if (cart.length === 0) {
+                footer.classList.add('hidden');
+                container.innerHTML = `
+                    <div class="text-center py-12 space-y-3">
+                        <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                        </div>
+                        <p class="font-semibold text-navy-900">Seu carrinho está vazio</p>
+                        <p class="text-xs text-slate-500 max-w-xs mx-auto">Adicione perfumes, cosméticos ou acessórios do nosso catálogo para iniciar seu pedido.</p>
+                        <button onclick="toggleCartDrawer(false)" class="mt-2 bg-navy-900 text-white text-xs font-semibold px-5 py-2.5 rounded-xl">Explorar Produtos</button>
+                    </div>
+                `;
+                return;
+            }
+
+            footer.classList.remove('hidden');
+            container.innerHTML = cart.map(item => `
+                <div class="flex items-center justify-between gap-3 bg-white p-3.5 rounded-xl border border-slate-200">
+                    <div class="flex-1 min-w-0">
+                        <span class="text-[10px] font-semibold text-gold-600 uppercase">${item.sku}</span>
+                        <h4 class="text-sm font-bold text-navy-900 truncate">${item.name}</h4>
+                        <p class="text-xs font-semibold text-slate-600 mt-0.5">${formatBRL(item.price)} un.</p>
+                    </div>
+                    <div class="flex items-center gap-2 bg-slate-100 rounded-lg p-1">
+                        <button onclick="updateQty(${item.id}, -1)" class="w-6 h-6 rounded-md bg-white text-navy-900 font-bold text-xs shadow-2xs">-</button>
+                        <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
+                        <button onclick="updateQty(${item.id}, 1)" class="w-6 h-6 rounded-md bg-white text-navy-900 font-bold text-xs shadow-2xs">+</button>
+                    </div>
+                </div>
+            `).join('');
+
+            const subtotal = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
+            subtotalEl.textContent = formatBRL(subtotal);
+
+            if (shippingCost !== null) {
+                shippingEl.textContent = shippingCost === 0 ? "Grátis" : formatBRL(shippingCost);
+                totalEl.textContent = formatBRL(subtotal + shippingCost);
+            } else {
+                shippingEl.textContent = "A calcular";
+                totalEl.textContent = formatBRL(subtotal);
+            }
+        }
+
+        function calculateShipping() {
+            const cep = document.getElementById('cep-input').value.replace(/\D/g, '');
+            const res = document.getElementById('shipping-result');
+            if (cep.length < 8) {
+                showToast("Por favor, digite um CEP válido com 8 dígitos.");
+                return;
+            }
+            const subtotal = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
+            if (cep.startsWith('0')) {
+                shippingCost = subtotal >= 200 ? 0 : 14.90;
+                res.textContent = shippingCost === 0 
+                    ? "Frete Grátis para São Paulo Capital (Entrega em 1 a 2 dias úteis)" 
+                    : "Entrega Expressa SP Capital: R$ 14,90 (1 a 2 dias úteis)";
+            } else {
+                shippingCost = subtotal >= 300 ? 0 : 24.90;
+                res.textContent = shippingCost === 0
+                    ? "Frete Grátis Nacional (Entrega em 3 a 6 dias úteis)"
+                    : "Envio Nacional Transportadora: R$ 24,90 (3 a 6 dias úteis)";
+            }
+            res.classList.remove('hidden');
+            updateCartUI();
+        }
+
+        function toggleCartDrawer(open) {
+            const overlay = document.getElementById('cart-overlay');
+            const drawer = document.getElementById('cart-drawer');
+            if (open) {
+                overlay.classList.remove('hidden');
+                drawer.classList.remove('translate-x-full');
+            } else {
+                overlay.classList.add('hidden');
+                drawer.classList.add('translate-x-full');
+            }
+        }
+
+        // 6. Modais (Produto, Checkout e Políticas Legais)
+        function openProductModal(id) {
+            const p = products.find(item => item.id === id);
+            if (!p) return;
+
+            document.getElementById('modal-prod-category').textContent = p.category;
+            document.getElementById('modal-prod-sku').textContent = `SKU: ${p.sku}`;
+            document.getElementById('modal-prod-title').textContent = p.name;
+            document.getElementById('modal-prod-price').textContent = formatBRL(p.price);
+            document.getElementById('modal-prod-desc').textContent = p.desc;
+            
+            const visual = document.getElementById('modal-prod-visual');
+            visual.className = `h-44 rounded-xl bg-gradient-to-br ${p.accent} flex items-center justify-center`;
+            visual.innerHTML = getProductSVG(p.iconType, "w-20 h-20");
+
+            const addBtn = document.getElementById('modal-add-btn');
+            addBtn.onclick = () => {
+                addToCart(p.id);
+                closeProductModal();
+                toggleCartDrawer(true);
+            };
+
+            const modal = document.getElementById('product-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeProductModal() {
+            const modal = document.getElementById('product-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function openCheckoutModal() {
+            toggleCartDrawer(false);
+            const modal = document.getElementById('checkout-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCheckoutModal() {
+            const modal = document.getElementById('checkout-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.getElementById('checkout-form').addEventListener('submit', e => {
+            e.preventDefault();
+            cart = [];
+            shippingCost = null;
+            updateCartUI();
+            closeCheckoutModal();
+            showToast("Pedido registrado com sucesso! Nossa equipe enviará a confirmação.");
+        });
+
+        document.getElementById('contact-form').addEventListener('submit', e => {
+            e.preventDefault();
+            e.target.reset();
+            showToast("Mensagem enviada à LOBO DOURADO VISAO AFIADA LTDA. Responderemos em breve.");
+        });
+
+        // 7. Conteúdo Completo das Páginas Legais (LGPD, Termos e Trocas CDC)
+        const legalTexts = {
+            privacidade: `
+                <h3 class="text-lg font-bold text-navy-900">Política de Privacidade e Proteção de Dados (LGPD)</h3>
+                <p>A <strong>LOBO DOURADO VISAO AFIADA LTDA</strong>, pessoa jurídica de direito privado inscrita no CNPJ sob o nº <strong>68.586.706/0001-10</strong>, com sede na <strong>Rua Padre Adelino, 1986 - Quarta Parada, São Paulo - SP, CEP: 03.303-000</strong>, valoriza a privacidade e a segurança dos dados pessoais de seus clientes, visitantes e parceiros comerciais, atuando em estrita conformidade com a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 - LGPD).</p>
+                <h4 class="font-bold text-navy-900 pt-2">1. Dados Coletados e Finalidade</h4>
+                <p>Coletamos apenas os dados estritamente necessários para o processamento de pedidos, emissão de Nota Fiscal Eletrônica (NF-e), entrega de mercadorias e atendimento ao cliente, tais como: nome completo, CPF, endereço de entrega, e-mail e telefone de contato.</p>
+                <h4 class="font-bold text-navy-900 pt-2">2. Compartilhamento e Segurança</h4>
+                <p>A LOBO DOURADO VISAO AFIADA LTDA não comercializa nem cede dados pessoais a terceiros para fins publicitários. O compartilhamento ocorre exclusivamente com operadores logísticos (transportadoras/Correios) e instituições financeiras autorizadas para viabilizar o pagamento e a entrega dos produtos adquiridos.</p>
+                <h4 class="font-bold text-navy-900 pt-2">3. Direitos do Titular e Canal do Encarregado (DPO)</h4>
+                <p>O titular poderá solicitar a confirmação, correção, anonimização ou exclusão de seus dados pessoais a qualquer momento através do e-mail oficial: <strong>fyimb78@gmail.com</strong> ou pelo telefone/WhatsApp <strong>(11) 97867-1777</strong>.</p>
+            `,
+            termos: `
+                <h3 class="text-lg font-bold text-navy-900">Termos de Uso e Condições Gerais de Compra</h3>
+                <p>Este site é operado pela empresa <strong>LOBO DOURADO VISAO AFIADA LTDA</strong> (Nome Fantasia: <strong>Lobo Dourado Visão Afiada</strong>), CNPJ <strong>68.586.706/0001-10</strong>, estabelecida na Rua Padre Adelino, 1986 - Quarta Parada, São Paulo - SP, CEP: 03.303-000.</p>
+                <h4 class="font-bold text-navy-900 pt-2">1. Objeto e Catálogo Comercial</h4>
+                <p>Disponibilizamos através desta plataforma a venda varejista de cosméticos, produtos de perfumaria, higiene pessoal, equipamentos de telefonia/comunicação, eletrodomésticos/áudio, artigos de viagem e bijuterias, conforme nossas atividades registradas junto à Receita Federal do Brasil.</p>
+                <h4 class="font-bold text-navy-900 pt-2">2. Preços, Pagamento e Nota Fiscal</h4>
+                <p>Todos os preços exibidos estão expressos em Reais (BRL). Após a confirmação do pagamento, o pedido é faturado com emissão de Nota Fiscal Eletrônica (NF-e) e encaminhado para despacho.</p>
+                <h4 class="font-bold text-navy-900 pt-2">3. Entregas e Prazos</h4>
+                <p>Os prazos de entrega variam conforme o CEP de destino e a modalidade de frete escolhida no ato da compra, contando-se em dias úteis a partir da confirmação do pagamento.</p>
+            `,
+            trocas: `
+                <h3 class="text-lg font-bold text-navy-900">Política de Trocas, Devoluções e Reembolso (CDC)</h3>
+                <p>Em respeito ao Código de Defesa do Consumidor (Lei nº 8.078/1990), a <strong>LOBO DOURADO VISAO AFIADA LTDA</strong> (CNPJ: 68.586.706/0001-10) assegura aos seus clientes total transparência nos processos de troca e devolução.</p>
+                <h4 class="font-bold text-navy-900 pt-2">1. Direito de Arrependimento (Prazo de 7 Dias)</h4>
+                <p>Para compras realizadas fora do estabelecimento físico (via internet ou telefone), o consumidor pode desistir da compra no prazo de até <strong>7 (sete) dias corridos</strong> a contar do recebimento do produto. O item deve ser devolvido em sua embalagem original, sem violação do lacre de segurança (especialmente para perfumes e cosméticos) e acompanhado da Nota Fiscal.</p>
+                <h4 class="font-bold text-navy-900 pt-2">2. Troca por Defeito de Fabricação</h4>
+                <p>Produtos duráveis (como equipamentos eletrônicos de áudio, telefonia e acessórios) contam com garantia legal de <strong>90 (noventa) dias</strong> e bens não duráveis (cosméticos e higiene pessoal) com prazo de <strong>30 (trinta) dias</strong> para reclamação de vícios aparentes ou de fácil constatação, nos termos do Art. 26 do CDC.</p>
+                <h4 class="font-bold text-navy-900 pt-2">3. Como Solicitar</h4>
+                <p>Envie o número do pedido e o motivo da solicitação para o e-mail <strong>fyimb78@gmail.com</strong> ou entre em contato pelo telefone/WhatsApp <strong>(11) 97867-1777</strong>. O estorno ou envio de novo produto será processado em até 5 dias úteis após a conferência técnica em nosso centro de distribuição em São Paulo - SP.</p>
+            `
+        };
+
+        function openLegalModal(tab = 'privacidade') {
+            switchLegalTab(tab);
+            const modal = document.getElementById('legal-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeLegalModal() {
+            const modal = document.getElementById('legal-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function switchLegalTab(tab) {
+            document.querySelectorAll('.legal-tab').forEach(btn => {
+                btn.classList.remove('bg-gold-400', 'text-navy-950');
+                btn.classList.add('bg-navy-800', 'text-slate-300');
+            });
+            const activeBtn = document.getElementById(`tab-${tab}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-navy-800', 'text-slate-300');
+                activeBtn.classList.add('bg-gold-400', 'text-navy-950');
+            }
+            document.getElementById('legal-content').innerHTML = legalTexts[tab] || legalTexts.privacidade;
+        }
+
+        // 8. Menu Mobile e Notificação Toast
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+        }
+
+        let toastTimer;
+        function showToast(msg) {
+            const box = document.getElementById('toast-box');
+            const label = document.getElementById('toast-message');
+            label.textContent = msg;
+            box.classList.remove('translate-y-24', 'opacity-0');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                box.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        }
+
+        // Inicialização
+        renderProducts();
+        updateCartUI();
+    </script>
+</body>
+</html>
